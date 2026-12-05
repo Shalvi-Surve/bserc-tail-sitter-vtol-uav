@@ -1,0 +1,23 @@
+{
+  "mission_distance_command_m": 500.0,
+  "simulation_duration_s": 63.49091541461819,
+  "maximum_horizontal_position_m": 711.4510810778529,
+  "maximum_altitude_m": 23.355068901988048,
+  "final_altitude_m": 0.0,
+  "final_horizontal_speed_m_s": 1.6283936726709107,
+  "final_vertical_speed_m_s": -1.3389759233298666,
+  "touchdown_detected": true,
+  "minimum_altitude_m": 0.0,
+  "maximum_speed_m_s": 19.926379562035052,
+  "maximum_pitch_deg": 90.73184087496995,
+  "minimum_pitch_deg": 3.6660428123254074,
+  "peak_electrical_power_w": 1582.6600004354527,
+  "maximum_thrust_n": 74.94382341397271,
+  "battery_energy_used_wh": 11.756949913112066,
+  "battery_energy_remaining_wh": 688.2430500868879,
+  "battery_state_of_charge_pct": 98.32043572669828,
+  "power_limit_exceeded_steps": 0,
+  "battery_depleted": false,
+  "reference_battery_capacity_wh": 700.0,
+  "model_status": "Conceptual 2D simulation; not flight-validated"
+}
